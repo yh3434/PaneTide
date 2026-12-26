@@ -2,7 +2,7 @@
 
 <img width="100%" alt="PaneTide · 창을 끌어 놓으면 화면이 나뉩니다" src="../media/ko/cover.png">
 
-<p align="center"><a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Mac용 다운로드</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">모든 릴리스</a> &nbsp; · &nbsp; <a href="#license">구매 및 활성화</a></p>
+<p align="center"><a href="https://panetide.pages.dev/ko/">공식 사이트 및 사용 가이드</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Mac용 다운로드</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">모든 릴리스</a> &nbsp; · &nbsp; <a href="#license">구매 및 활성화</a></p>
 
 **PaneTide는 Mac 메뉴 막대에서 쓰는 윈도우 정렬 앱입니다.** 제목 막대를 드래그하면 화면 가장자리에 즐겨찾는 레이아웃이 나타납니다. 원하는 타일 위에서 미리 보기를 확인하고 놓으세요. 키보드만으로도 사용할 수 있습니다.
 

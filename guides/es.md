@@ -2,7 +2,7 @@
 
 <img width="100%" alt="PaneTide · Arrastra, suelta y divide la pantalla" src="../media/es/cover.png">
 
-<p align="center"><a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Descargar para Mac</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">Todas las versiones</a> &nbsp; · &nbsp; <a href="#license">Compra y activación</a></p>
+<p align="center"><a href="https://panetide.pages.dev/es/">Sitio oficial y guías</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Descargar para Mac</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">Todas las versiones</a> &nbsp; · &nbsp; <a href="#license">Compra y activación</a></p>
 
 **PaneTide organiza las ventanas desde la barra de menús de tu Mac.** Arrastra una ventana por la barra de título para ver tus diseños favoritos. Pasa el puntero sobre uno para previsualizarlo y suelta la ventana para colocarla. También puedes hacerlo todo con el teclado.
 

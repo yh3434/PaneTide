@@ -2,7 +2,7 @@
 
 <img width="100%" alt="PaneTide · 拖曳視窗，放開就分割畫面" src="../media/zh-Hant/cover.png">
 
-<p align="center"><a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ 下載 Mac 通用版</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">所有版本</a> &nbsp; · &nbsp; <a href="#license">購買與啟用</a></p>
+<p align="center"><a href="https://panetide.pages.dev/zh-tw/">官網與分割畫面教學</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ 下載 Mac 通用版</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">所有版本</a> &nbsp; · &nbsp; <a href="#license">購買與啟用</a></p>
 
 **PaneTide 是常駐 Mac 選單列的視窗管理工具。** 拖曳視窗標題列時，常用佈局會出現在螢幕邊緣。將指標移到圖示上預覽，放開就能定位。也能直接用鍵盤操作。
 

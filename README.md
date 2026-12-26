@@ -2,7 +2,7 @@
 
 <img width="100%" alt="PaneTide · 拖动窗口，松手分屏" src="media/zh-Hans/cover.png">
 
-<p align="center"><a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ 下载 Mac 通用版</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">全部版本</a> &nbsp; · &nbsp; <a href="#license">购买与激活</a></p>
+<p align="center"><a href="https://panetide.pages.dev/zh-cn/">官网与分屏教程</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ 下载 Mac 通用版</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">全部版本</a> &nbsp; · &nbsp; <a href="#license">购买与激活</a></p>
 
 **PaneTide 是一款常驻 Mac 菜单栏的窗口管理工具。** 拖动窗口时，常用布局会出现在屏幕边缘。把指针移到想要的位置，预览合适就松手。习惯键盘的人也可以直接用快捷键。
 

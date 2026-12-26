@@ -2,7 +2,7 @@
 
 <img width="100%" alt="PaneTide · Organisez vos fenêtres d’un glisser-déposer" src="../media/fr/cover.png">
 
-<p align="center"><a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Télécharger pour Mac</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">Toutes les versions</a> &nbsp; · &nbsp; <a href="#license">Achat et activation</a></p>
+<p align="center"><a href="https://panetide.pages.dev/fr/">Site officiel et guides</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Télécharger pour Mac</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">Toutes les versions</a> &nbsp; · &nbsp; <a href="#license">Achat et activation</a></p>
 
 **PaneTide organise vos fenêtres depuis la barre des menus de votre Mac.** Faites glisser une fenêtre par sa barre de titre pour afficher vos dispositions favorites. Survolez une vignette pour voir le résultat, puis relâchez. Vous pouvez aussi tout faire au clavier.
 

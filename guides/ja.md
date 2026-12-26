@@ -2,7 +2,7 @@
 
 <img width="100%" alt="PaneTide · ドラッグひとつで、画面を分割" src="../media/ja/cover.png">
 
-<p align="center"><a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Mac 版をダウンロード</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">すべてのリリース</a> &nbsp; · &nbsp; <a href="#license">購入と認証</a></p>
+<p align="center"><a href="https://panetide.pages.dev/ja/">公式サイトと使い方</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Mac 版をダウンロード</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">すべてのリリース</a> &nbsp; · &nbsp; <a href="#license">購入と認証</a></p>
 
 **PaneTide は Mac のメニューバーから使えるウインドウ管理アプリです。** タイトルバーをドラッグすると、画面の端にお気に入りのレイアウトが並びます。プレビューを見て、好きな場所で放すだけ。キーボードだけでも操作できます。
 

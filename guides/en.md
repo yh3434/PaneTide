@@ -2,7 +2,7 @@
 
 <img width="100%" alt="PaneTide · Drag, drop and split your screen" src="../media/en/cover.png">
 
-<p align="center"><a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Download for Mac</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">All releases</a> &nbsp; · &nbsp; <a href="#license">Buy & activate</a></p>
+<p align="center"><a href="https://panetide.pages.dev/en/">Website and window guides</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/download/v0.3.0/PaneTide-0.3.0-Universal.zip"><strong>↓ Download for Mac</strong></a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases/tag/v0.3.0">v0.3.0</a> &nbsp; · &nbsp; <a href="https://github.com/yh3434/PaneTide/releases">All releases</a> &nbsp; · &nbsp; <a href="#license">Buy & activate</a></p>
 
 **PaneTide is a window manager that lives in your Mac menu bar.** Drag a window by its title bar to reveal your favorite layouts. Hover over a tile for a preview, then release to place the window. You can also do it all from the keyboard.
 
